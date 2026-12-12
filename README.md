@@ -20,6 +20,7 @@
 - 🧩 **۴۹,۹۶۸ تخصیص ریشه** (Root Assignment) به کلمات قرآن
 - 🏗️ دو لایهٔ توزیعی (Distributional Layers) برای تحلیل معناشناسی ریشه‌ها
 
+# Don't Forget CALL GetVersesByRoot("FROM 1Roots->roots1792 tabale") مهم اینو فراموش نکنید چون این قسمت سخته!
 
 ---
 
