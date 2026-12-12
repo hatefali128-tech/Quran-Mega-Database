@@ -18,10 +18,8 @@
 
 - 🔢 **۱,۶۴۲ ریشهٔ قرآنی** (Root Register) به‌صورت کامل و بدون شکاف
 - 🧩 **۴۹,۹۶۸ تخصیص ریشه** (Root Assignment) به کلمات قرآن
-- 📊 **۷۷,۴۲۹ کلمهٔ orthographic** در لجر توکن‌ها (Token Ledger)
 - 🏗️ دو لایهٔ توزیعی (Distributional Layers) برای تحلیل معناشناسی ریشه‌ها
 
-> این اعداد از فایل مرجع `quranic-corpus-morphology-0.4.txt` (Quranic Arabic Corpus, University of Leeds) استخراج شده و SHA-256 آن تأیید شده است. 🧪✅
 
 ---
 
